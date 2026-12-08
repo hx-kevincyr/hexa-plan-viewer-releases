@@ -1,9 +1,10 @@
-HEXA 0.4.0
+HEXA 0.4.1
 
-- Interface compacte : en-tête de 40 px et barres de visionneuse de 36 px, avec les deux canevas alignés.
-- Onglets de jeux de plans conservant la page, le zoom et la position.
-- Navigation par tags détectés dans les titres et numéros de feuilles; règles personnalisables et tags vides masqués.
-- Recherche dans l’en-tête avec Ctrl+K, explorateur redimensionnable et mode concentration.
-- Outils d’annotation flottants et repliables; zoom et déplacement conservés lors des changements de disposition.
+- Préparation de toutes les feuilles à l’ouverture du PDF, avec progression et annulation.
+- Navigation immédiate vers les pages préparées, y compris les feuilles éloignées sorties du cache d’images décodées.
+- Aperçus sans perte conservés en mémoire; cache décodé limité à 64 Mio et raffinement haute résolution en arrière-plan.
+- Priorité à la navigation sur l’analyse des liens et du texte.
+- Validation sur un plan de 67 feuilles : préparation initiale d’environ 43 secondes, puis changements de page mesurés sous 43 ms sur la machine de test.
+- Onglets, positions, annotations, mémoire locale et sauvegardes conservés.
 
 Les annotations et la mémoire locale sont conservées lors de la mise à jour.
